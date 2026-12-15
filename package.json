@@ -1,0 +1,28 @@
+{
+  "name": "projetwebd",
+  "version": "1.0.0",
+  "description": "Dépot GitHub : https://github.com/inesdavi/cinema-omdb.git",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/inesdavi/cinema-omdb.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/inesdavi/cinema-omdb/issues"
+  },
+  "homepage": "https://github.com/inesdavi/cinema-omdb#readme",
+  "devDependencies": {
+    "serve": "^14.2.8",
+    "vite": "^8.4.2"
+  }
+}
