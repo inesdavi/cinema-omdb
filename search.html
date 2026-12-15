@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cinéma - Recherche de films</title>
+</head>
+<body>
+  <header>
+    <h1>Recherche de films</h1>
+    <nav>
+      <a href="index.html">Accueil</a>
+      <a href="search.html">Recherche</a>
+      <a href="movie.html">Détail</a>
+    </nav>
+  </header>
+  <main>
+    <form id="recherche-form">
+      <label for="recherche-input">Titre ou mots clé</label>
+      <input id="recherche-input" name="requete" type="text" placeholder="Ex : Harry Potter, Dune..." required/>
+      <label for="annee-input">Année</label>
+      <input id="annee-input" name="annee" type="number" placeholder="Ex : 2024"/>
+      <button type="submit">Recherche</button>
+    </form>
+    <p id="recherche-status"></p>
+    <ul id="liste-films"></ul>
+    <div id="recherche-resultat"></div>
+  </main>
+  <script type="module" src="/src/search.js"></script>
+</body>
+</html>
